@@ -1,0 +1,34 @@
+/*
+  Page dressing for the demos only. Do not copy this file into a real site.
+  The code for each effect is inside its demo page, between the EFFECT marks.
+*/
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1.0625rem;line-height:1.55;color:#101623;background:#fff}
+img{max-width:100%}
+h1,h2,h3{line-height:1.08;margin:0 0 .45em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,7vw,3.6rem)}
+h2{font-size:clamp(1.6rem,5vw,2.4rem)}
+p{margin:0 0 1em}
+a{color:inherit}
+
+.demo-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:10px 20px;background:#0B1F4D;color:#fff;font-size:.95rem}
+.demo-bar a{color:#8FDDEB;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.demo-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo-note{margin:28px 0;padding:16px 18px;border-radius:14px;background:#F1F8FA;border:1px solid #D5E1E7}
+.demo-note p:last-child{margin-bottom:0}
+.demo-filler{padding:56px 0}
+.demo-filler p{max-width:38em}
+.kicker{margin:0 0 10px;font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-text,#07748A)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--brand,#0B1F4D);color:#fff;font-weight:700;text-decoration:none}
+.btn:focus-visible,.demo-bar a:focus-visible,.demo-list a:focus-visible{outline:3px solid #0A9BB5;outline-offset:3px}
+
+.demo-list{list-style:none;margin:24px 0 56px;padding:0;display:grid;gap:14px}
+.demo-list a{display:block;padding:18px 20px;border:1px solid #D5E1E7;border-radius:14px;text-decoration:none;background:#fff}
+.demo-list b{display:block;font-size:1.2rem;color:#0B1F4D}
+.demo-list span{color:#46505F}
+@media (min-width:760px){.demo-list{grid-template-columns:1fr 1fr}}
+@media (hover:hover) and (pointer:fine){.demo-list a:hover{background:#F1F8FA}}
+.demo-top{padding-bottom:0}
+.demo-foot{margin:-32px 0 56px;color:#46505F}
+.demo-foot a{color:#07748A;font-weight:700}
